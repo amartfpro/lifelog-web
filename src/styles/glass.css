@@ -1,0 +1,28 @@
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-stroke);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  backdrop-filter: blur(12px) saturate(140%);
+  color: var(--glass-text);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--elev-glass);
+}
+
+@supports not (backdrop-filter: blur(12px)) {
+  .glass {
+    background: rgba(20, 14, 8, 0.92);
+  }
+}
+
+.page {
+  background-color: var(--paper);
+  border-radius: var(--radius-md);
+  box-shadow: var(--elev-page);
+  padding: var(--space-6);
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid var(--rule);
+  margin: var(--space-3) 0;
+}

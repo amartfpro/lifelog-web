@@ -1,0 +1,21 @@
+node_modules/
+.pnpm-store/
+dist/
+dist-ssr/
+coverage/
+
+.env
+.env.local
+.env.*.local
+!.env.example
+
+*.log
+.idea/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.DS_Store
+Thumbs.db
+
+# Vercel
+.vercel

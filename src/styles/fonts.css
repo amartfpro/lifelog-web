@@ -1,0 +1,44 @@
+/* Mrs Saint Delafield se carga desde index.html (Google Fonts).
+ * Aquí solo declaramos la familia global y reglas de tamaño base. */
+
+html,
+body {
+  font-family: 'Mrs Saint Delafield', cursive;
+  font-feature-settings:
+    'kern' 1,
+    'liga' 1;
+  font-size: 20px;
+  line-height: 1.4;
+  color: var(--ink);
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+.display {
+  font-family: 'Mrs Saint Delafield', cursive;
+  font-size: 52px;
+  line-height: 60px;
+  letter-spacing: -0.5px;
+}
+
+h2 {
+  font-family: 'Mrs Saint Delafield', cursive;
+  font-size: 36px;
+  line-height: 44px;
+}
+
+h3 {
+  font-family: 'Mrs Saint Delafield', cursive;
+  font-size: 28px;
+  line-height: 36px;
+}
+
+.lifelog-script {
+  font-family: 'Mrs Saint Delafield', cursive;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums lining-nums;
+}

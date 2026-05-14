@@ -1,0 +1,59 @@
+/* Lifelog · design tokens
+ * Documentación: docs/04-design.md §2
+ */
+
+:root {
+  /* Tema "Papel" (claro) */
+  --paper: #f4eedf;
+  --paper-edge: #e6dfcc;
+  --paper-shadow: rgba(60, 40, 20, 0.1);
+  --desk: #2a1e13;
+  --ink: #15110c;
+  --ink-faded: #5c4d3d;
+  --ink-trace: #9b8a75;
+  --rule: #c8b997;
+  --accent-ok: #3d6a2e;
+  --accent-warn: #b5462e;
+  --glass-bg: rgba(20, 14, 8, 0.78);
+  --glass-stroke: rgba(255, 240, 220, 0.1);
+  --glass-text: #f4eedf;
+
+  /* Sombras */
+  --elev-page: 0 8px 28px var(--paper-shadow);
+  --elev-glass: 0 4px 16px rgba(0, 0, 0, 0.25);
+  --elev-modal: 0 16px 48px rgba(0, 0, 0, 0.25);
+
+  /* Espaciado */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Radios */
+  --radius-sm: 4px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+}
+
+/* Tema "Cuero" (oscuro) */
+.v-theme--cuero,
+[data-theme='cuero'] {
+  --paper: #1e140c;
+  --paper-edge: #2e2114;
+  --paper-shadow: rgba(0, 0, 0, 0.45);
+  --desk: #0c0805;
+  --ink: #f0e6d2;
+  --ink-faded: #b8a988;
+  --ink-trace: #7c6e58;
+  --rule: #4a3a26;
+  --accent-ok: #9dbe7c;
+  --accent-warn: #d86a4f;
+  --glass-bg: rgba(15, 10, 5, 0.55);
+  --glass-stroke: rgba(255, 240, 220, 0.14);
+  --glass-text: #f4eedf;
+}
